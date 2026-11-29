@@ -1,0 +1,66 @@
+{
+  "method": "known_target_missing_rate_reference_NOT_blind_GMM",
+  "target_missing_rate": 0.5,
+  "n_samples": 16678,
+  "class_names": [
+    "TE",
+    "NEC",
+    "LYM",
+    "TAS"
+  ],
+  "observed_rate": [
+    0.39980813047127955,
+    0.08010552824079625,
+    0.020745892792900827,
+    0.3930327377383379
+  ],
+  "prior": [
+    0.7996162609425591,
+    0.1602110564815925,
+    0.041491785585801653,
+    0.7860654754766758
+  ],
+  "manifest_sha256": "8138c51b67bc05be1a7d553f28323783f820f3d0345ef039e50b960daa04e625",
+  "classes": [
+    {
+      "class_name": "TE",
+      "observed_rate": 0.39980813047127955,
+      "prior": 0.7996162609425591,
+      "missing_rate": 0.5,
+      "correction_ratio": 2.0,
+      "warnings": [
+        "Uses privileged target corruption rate; reference only"
+      ]
+    },
+    {
+      "class_name": "NEC",
+      "observed_rate": 0.08010552824079625,
+      "prior": 0.1602110564815925,
+      "missing_rate": 0.5,
+      "correction_ratio": 2.0,
+      "warnings": [
+        "Uses privileged target corruption rate; reference only"
+      ]
+    },
+    {
+      "class_name": "LYM",
+      "observed_rate": 0.020745892792900827,
+      "prior": 0.041491785585801653,
+      "missing_rate": 0.5,
+      "correction_ratio": 2.0,
+      "warnings": [
+        "Uses privileged target corruption rate; reference only"
+      ]
+    },
+    {
+      "class_name": "TAS",
+      "observed_rate": 0.3930327377383379,
+      "prior": 0.7860654754766758,
+      "missing_rate": 0.5,
+      "correction_ratio": 2.0,
+      "warnings": [
+        "Uses privileged target corruption rate; reference only"
+      ]
+    }
+  ]
+}

@@ -24,7 +24,7 @@ def main():
         ema.begin_epoch(ep,student);optimizer.zero_grad(set_to_none=True)
         r=ablation2_batch(student,x,y,criterion,(.1,.15,.25,.5),ema,w)
         r.total.backward();optimizer.step();ema.after_optimizer_step(student,step_succeeded=True)
-        meter=AuxiliaryMeter(('TE','TAS','LYM','NEC'));meter.update(r,y,['a','b']);s=meter.summary(ema,w)
+        meter=AuxiliaryMeter(('TE','NEC','LYM','TAS'));meter.update(r,y,['a','b']);s=meter.summary(ema,w)
         print(f'Epoch {ep+1} active={ema.active} updates={ema.num_updates} accepted={sum(s["accepted"])} total={r.total.item():.6f}')
         if ep==0: assert r.total==r.pu and not ema.active
         else: assert sum(s['accepted'])>0 and all(p.grad is None for p in ema.teacher.parameters())

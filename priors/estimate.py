@@ -22,7 +22,7 @@ def main():
     p.add_argument('--manifest', required=True, type=Path)
     p.add_argument('--embeddings', required=True, type=Path)
     p.add_argument('--output', required=True, type=Path)
-    p.add_argument('--classes', nargs='+', default=['TE','TAS','LYM','NEC'])
+    p.add_argument('--classes', nargs='+', default=['TE','NEC','LYM','TAS'])
     p.add_argument('--pca-dim', type=int, default=16)
     p.add_argument('--seed', type=int, default=11)
     p.add_argument('--min-positives', type=int, default=20)

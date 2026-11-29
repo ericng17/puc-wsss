@@ -42,8 +42,8 @@ def main():
         ids=[f'patch{i}-[1 1 1 1].png' for i in range(4)]
         for i in ids:
             rgb=np.full((16,16,3),35,np.uint8);rgb[3:13,3:13]=220;Image.fromarray(rgb).save(train/i)
-        manifest=t/'manifest.csv';manifest.write_text('image_id,TE,TAS,LYM,NEC\n'+'\n'.join(i+','+','.join(map(str,row)) for i,row in zip(ids,np.eye(4,dtype=int)))+'\n')
-        prior=t/'prior.json';prior.write_text(json.dumps(dict(manifest_sha256=sha256(manifest),class_names=['TE','TAS','LYM','NEC'],n_samples=4,prior=[.5]*4,observed_rate=[.25]*4)))
+        manifest=t/'manifest.csv';manifest.write_text('image_id,TE,NEC,LYM,TAS\n'+'\n'.join(i+','+','.join(map(str,row)) for i,row in zip(ids,np.eye(4,dtype=int)))+'\n')
+        prior=t/'prior.json';prior.write_text(json.dumps(dict(manifest_sha256=sha256(manifest),class_names=['TE','NEC','LYM','TAS'],n_samples=4,prior=[.5]*4,observed_rate=[.25]*4)))
         weights=t/'init.pth';torch.save(ToyNet(4).state_dict(),weights)
         kwargs=dict(seed=11,network='toy_test_model',n_class=4,amp_dtype='none',trainroot=str(train),manifest=str(manifest),dataset='luad',prior_json=str(prior),img_size=16,method='ablation2',pu_loss='logistic',weights=str(weights),init_sha256=sha256(weights),dataset_revision='synthetic',eval_every=0,infer_thr=None,cam_w_28_1=.6,cam_w_28_2=.2,cam_w_deep=.2,train_cls_thr=.2,batch_size=2,num_workers=0,max_epoches=3,lr=.01,wt_dec=.0005,loss_w_56=.1,loss_w_28_1=.15,loss_w_28_2=.25,loss_w_deep=.5,save_checkpoints=True,save_last_k_checkpoints=0,checkpoint_name='stage1_last.pth',smoke_batches=0,session_hours=0,warmup_epochs=1,ema_decay=.99,aux_weighting='uncertainty',lambda_cons=1.,lambda_corr=1.,observed_threshold=.5,confidence_threshold=[.5],stability_threshold=[.6],brightness=.1,contrast=.1,saturation=.1,flip_prob=.5,quarter_turn=True)
         sys.modules['toy_test_model']=SimpleNamespace(Net=ToyNet)

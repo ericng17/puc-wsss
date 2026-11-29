@@ -98,3 +98,8 @@ events.out.tfevents.*
 /tmp/
 /temp/
 *.tmp
+
+# Private evaluation
+/audit/
+/private_audit/
+*_posthoc.json
