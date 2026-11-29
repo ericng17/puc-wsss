@@ -1,0 +1,15 @@
+{
+  "dataset_repo": "nttduc/wsss-pathology",
+  "dataset_revision": "db41ca8ad5fed44d81ce8e6acb3276647a6d9b47",
+  "dataset_source": "pinned_hf_archive",
+  "split": "training",
+  "image_count": 16678,
+  "image_ids_sha256": "50e7ff812faa26628fe3c6211345866106758dcd1066d777c61e8a51f55de82b",
+  "uni_revision": "b55a5ec6cade1a39edfe6534189a9b8ca7a022f0",
+  "feature_shape": [
+    16678,
+    1024
+  ],
+  "batch_size": 8,
+  "source_archive_sha256": "289aad6239e33ea1cc52f8a1ebb7ae83a2b2d4f98f875a5a800ce5a1539e9595"
+}

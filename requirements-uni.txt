@@ -1,0 +1,4 @@
+-r requirements-b02.txt
+timm>=1.0
+huggingface-hub>=0.24
+Pillow>=10
