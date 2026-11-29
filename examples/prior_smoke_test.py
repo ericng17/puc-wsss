@@ -14,7 +14,7 @@ def synthetic(seed=11, n=6000):
 
 def main():
     x,s,y = synthetic()
-    result = estimate_priors(x,s,class_names=['TE','TAS','LYM','NEC'],pca_dim=0)
+    result = estimate_priors(x,s,class_names=['TE','NEC','LYM','TAS'],pca_dim=0)
     # These simulated features intentionally align with each class axis. The other
     # axes are nuisance mixtures; use the output to diagnose model misspecification.
     print('Class     q      estimated_pi  true_pi   estimated_r  true_r')

@@ -29,7 +29,7 @@ def main():
     criterion=ClasswiseNNPU([.5]*4,[.25]*4);weights=(.1,.15,.25,.5)
     for ep in range(2):
         ema.begin_epoch(ep,student); opt.zero_grad(set_to_none=True)
-        meter=AuxiliaryMeter(('TE','TAS','LYM','NEC'));risk=RiskMeter()
+        meter=AuxiliaryMeter(('TE','NEC','LYM','TAS'));risk=RiskMeter()
         result=ablation2_batch(student,x,y,criterion,weights,ema,weighting,risk_meter=risk)
         assert torch.isfinite(result.total)
         result.total.backward()

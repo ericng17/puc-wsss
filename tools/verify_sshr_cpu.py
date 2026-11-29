@@ -19,7 +19,7 @@ def main():
         root=Path(temp)/'train';root.mkdir();m=Path(temp)/'s.csv'
         ids=['a-[1 1 1 1].png','b-[1 1 1 1].png']
         for i in ids:Image.new('RGB',(32,32),color=(120,140,100)).save(root/i)
-        m.write_text('image_id,TE,TAS,LYM,NEC\n'+ids[0]+',0,0,0,0\n'+ids[1]+',1,0,1,0\n')
+        m.write_text('image_id,TE,NEC,LYM,TAS\n'+ids[0]+',0,0,0,0\n'+ids[1]+',1,0,1,0\n')
         keys,y,info=load_contract(root,m,'luad')
         dataset=ManifestDataset(root,keys,y,dataset='luad',img_size=32)
         _,x,s=next(iter(torch.utils.data.DataLoader(dataset,batch_size=2)))

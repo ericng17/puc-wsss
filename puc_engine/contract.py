@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 from priors.io import read_manifest
 
-CLASSES = {'luad': ('TE','TAS','LYM','NEC'), 'bcss': ('TUM','STR','LYM','NEC')}
+CLASSES = {'luad': ('TE','NEC','LYM','TAS'), 'bcss': ('TUM','STR','LYM','NEC')}
 
 def sha256(path):
     h = hashlib.sha256()

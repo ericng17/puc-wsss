@@ -15,9 +15,9 @@ def case(tmp_path):
     ids=['b-[1 1 1 1].png','a-[1 1 1 1].png','c-[1 1 1 1].png','d-[1 1 1 1].png']
     for i in ids: (root/i).touch()
     manifest=tmp_path/'manifest.csv'
-    manifest.write_text('image_id,TE,TAS,LYM,NEC\n'+'\n'.join(i+','+s for i,s in zip(ids,['1,0,0,0','0,1,0,0','0,0,1,1','0,0,0,0']))+'\n')
+    manifest.write_text('image_id,TE,NEC,LYM,TAS\n'+'\n'.join(i+','+s for i,s in zip(ids,['1,0,0,0','0,1,0,0','0,0,1,1','0,0,0,0']))+'\n')
     prior=tmp_path/'prior.json'
-    p=dict(manifest_sha256=sha256(manifest),class_names=['TE','TAS','LYM','NEC'],n_samples=4,prior=[.5]*4,observed_rate=[.25]*4)
+    p=dict(manifest_sha256=sha256(manifest),class_names=['TE','NEC','LYM','TAS'],n_samples=4,prior=[.5]*4,observed_rate=[.25]*4)
     prior.write_text(json.dumps(p))
     return root,manifest,prior,p
 
@@ -54,7 +54,7 @@ def test_nnpu_diagnostics_and_backward():
     criterion=ClasswiseNNPU([.7,.6,.3,.15],[.42,.36,.18,.09]);meter=RiskMeter()
     for _ in range(2):
         loss=classification_loss(heads,y,(.1,.15,.25,.5),criterion,meter);loss.backward()
-    stats=meter.summary(['TE','TAS','LYM','NEC'])
+    stats=meter.summary(['TE','NEC','LYM','TAS'])
     assert stats['batches']==2 and len(stats['heads'])==4
     assert stats['heads']['out_deep']['no_positive_fraction']==[0,0,0,1]
     assert all(torch.isfinite(x.grad).all() for x in heads)

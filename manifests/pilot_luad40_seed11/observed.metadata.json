@@ -1,0 +1,29 @@
+{
+  "dataset": "luad",
+  "dataset_repo": "nttduc/wsss-pathology",
+  "dataset_revision": "db41ca8ad5fed44d81ce8e6acb3276647a6d9b47",
+  "split": "training",
+  "n_samples": 16678,
+  "class_names": [
+    "TE",
+    "NEC",
+    "LYM",
+    "TAS"
+  ],
+  "missingness": "independent Bernoulli deletion of positive labels",
+  "target_missing_rate": 0.4,
+  "corruption_seed": 11,
+  "rng": "NumPy Generator(PCG64)",
+  "numpy_version": "2.3.5",
+  "draw_order": "lexicographically sorted canonical image_id, then TE NEC LYM TAS; one float64 draw per cell",
+  "all_zero_policy": "keep",
+  "observed_positive_counts": [
+    7951,
+    1577,
+    408,
+    7976
+  ],
+  "observed_all_zero_patches": 3660,
+  "input_ids_sha256": "50e7ff812faa26628fe3c6211345866106758dcd1066d777c61e8a51f55de82b",
+  "manifest_sha256": "0fef26676cf763f8b17888ea4e76341230e25cd95a264c571207f163aa42eddb"
+}

@@ -1,0 +1,111 @@
+{
+  "method": "fixed_positive_diagonal_gaussian_em",
+  "n_samples": 16678,
+  "feature_dim": 16,
+  "pca_dim_requested": 16,
+  "seed": 11,
+  "class_names": [
+    "TE",
+    "NEC",
+    "LYM",
+    "TAS"
+  ],
+  "prior": [
+    0.9498623935428716,
+    0.15382157465034946,
+    0.09729812791458192,
+    0.9422538585168324
+  ],
+  "observed_rate": [
+    0.5494663628732462,
+    0.10996522364791941,
+    0.02884038853579566,
+    0.557560858616141
+  ],
+  "classes": [
+    {
+      "class_name": "TE",
+      "n_positive": 9164,
+      "n_unlabeled": 7514,
+      "observed_rate": 0.5494663628732462,
+      "alpha": 0.888715065146129,
+      "prior": 0.9498623935428716,
+      "missing_rate": 0.4215305642075129,
+      "correction_ratio": 1.7286998035255359,
+      "converged": true,
+      "iterations": 9,
+      "separation": 5.227881516212713,
+      "mean_log_likelihood": -21.790253473714014,
+      "near_optimal_alpha_range": [
+        0.8887182194554016,
+        0.8887182194554016
+      ],
+      "warnings": []
+    },
+    {
+      "class_name": "NEC",
+      "n_positive": 1834,
+      "n_unlabeled": 14844,
+      "observed_rate": 0.10996522364791941,
+      "alpha": 0.04927487348548425,
+      "prior": 0.15382157465034946,
+      "missing_rate": 0.2851118323428917,
+      "correction_ratio": 1.3988201864877472,
+      "converged": true,
+      "iterations": 12,
+      "separation": 2.724049270042379,
+      "mean_log_likelihood": -22.36052710111217,
+      "near_optimal_alpha_range": [
+        0.049229567245540715,
+        0.049305101110991685
+      ],
+      "warnings": []
+    },
+    {
+      "class_name": "LYM",
+      "n_positive": 481,
+      "n_unlabeled": 16197,
+      "observed_rate": 0.02884038853579566,
+      "alpha": 0.07049071910597006,
+      "prior": 0.09729812791458192,
+      "missing_rate": 0.7035874260487863,
+      "correction_ratio": 3.3736760444062313,
+      "converged": true,
+      "iterations": 12,
+      "separation": 2.196868769308197,
+      "mean_log_likelihood": -22.69157684523452,
+      "near_optimal_alpha_range": [
+        0.07046327314973261,
+        0.07063097452418443
+      ],
+      "warnings": []
+    },
+    {
+      "class_name": "TAS",
+      "n_positive": 9299,
+      "n_unlabeled": 7379,
+      "observed_rate": 0.557560858616141,
+      "alpha": 0.8694822946664496,
+      "prior": 0.9422538585168324,
+      "missing_rate": 0.4082689568458999,
+      "correction_ratio": 1.6899569687432767,
+      "converged": true,
+      "iterations": 11,
+      "separation": 5.24395507285561,
+      "mean_log_likelihood": -22.09472197145325,
+      "near_optimal_alpha_range": [
+        0.8694726441095341,
+        0.8694726441095341
+      ],
+      "warnings": []
+    }
+  ],
+  "manifest_sha256": "c92ca2a20c1695371a8c4fdf894011875d92c4d69bf47cdaf39b552d378012cb",
+  "embeddings_sha256": "43dee39701efa19f414025bc72f00a88e5b9edec24e1cb27148d38bce1f681d1",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  },
+  "min_positives": 20
+}

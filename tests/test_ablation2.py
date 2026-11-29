@@ -64,7 +64,7 @@ def test_active_recovery_and_immutable_labels():
     assert all(p.grad is None for p in ema.teacher.parameters())
     assert all(p.grad is not None and torch.isfinite(p.grad).all() for p in net.parameters())
     assert all(p.grad is not None for p in w.parameters())
-    meter=AuxiliaryMeter(('TE','TAS','LYM','NEC'));meter.update(r,y,['a','b'])
+    meter=AuxiliaryMeter(('TE','NEC','LYM','TAS'));meter.update(r,y,['a','b'])
     s=meter.summary(ema,w)
     assert sum(s['accepted'])==5 and len(meter.records)==5 and sum(s['unknown'])==5
     assert {a['image_id'] for a in meter.records}=={'a','b'}
