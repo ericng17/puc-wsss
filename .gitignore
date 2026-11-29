@@ -103,3 +103,10 @@ events.out.tfevents.*
 /audit/
 /private_audit/
 *_posthoc.json
+
+# Research artifacts
+/manifests/**/*.csv
+*.zip
+
+# Credentials
+*token.txt
