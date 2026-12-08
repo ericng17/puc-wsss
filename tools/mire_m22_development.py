@@ -16,6 +16,11 @@ CONFIGS={
 }
 def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
 
+def no_label_cost(problem):
+    # Remove costs only for unobserved classes; r=1 with y=1 is impossible.
+    rates=np.where(problem.observed==1,problem.missing_rate,1.)
+    return Problem(problem.unary,problem.observed,rates,problem.edges,problem.weights,problem.spatial)
+
 def evaluate(evidence,reference,uni):
     meta=json.loads((uni/'uni_index.json').read_text()); index=json.loads((evidence/'evidence_index.json').read_text()); assert meta['teacher_sha256']==index['checkpoint_sha256'] and meta['token_shape']==[14,14,1024] and meta['uni_revision']=='b55a5ec6cade1a39edfe6534189a9b8ca7a022f0'
     assert meta['manifest_sha256']=='c92ca2a20c1695371a8c4fdf894011875d92c4d69bf47cdaf39b552d378012cb'
@@ -37,9 +42,9 @@ def evaluate(evidence,reference,uni):
             t=time.monotonic(); cam=cams[w]; reg=regionize(cam,uf if edges else d['features'],d['rgb'],part); pr,_=build_problem(reg,y,d['prob'],beta=32,spatial=.5,probability=.15)
             res=solve(pr,time_limit=2); status='optimal' if res.optimal else res.status; statuses[name][status]=statuses[name].get(status,0)+1
             pred[name]=refine_pixels(cam,reg,res.labels) if res.feasible else np.full(reg.ids.shape,255,np.uint8); times[name].append(time.monotonic()-t)
-            if name in ('M2_control','UNI_proto_1_edges'):
+            if name in ('M2_control','UNI_proto_1_edges','UNI_proto_2'):
                 # Same evidence + constraints, no missing label activation cost. Paired control.
-                alt=solve(Problem(pr.unary,y,np.ones(4),pr.edges,pr.weights,pr.spatial),time_limit=2)
+                alt=solve(no_label_cost(pr),time_limit=2)
                 pred[name+'_no_label_cost']=refine_pixels(cam,reg,alt.labels) if alt.feasible else np.full(reg.ids.shape,255,np.uint8)
         gt=np.asarray(Image.open(gtpath)); assert gt.shape==d['cam'].shape[1:] and np.isin(gt,[0,1,2,3,4]).all()
         for n,m in pred.items(): pairs.setdefault(n,[]).append((m,gt,y))

@@ -45,3 +45,14 @@ def test_fusion_zero_and_shape():
 def test_invalid_unit_and_alignment():
     with pytest.raises(ValueError): unit(np.zeros((2,2)))
     with pytest.raises(ValueError): pool_cam(np.ones((4,5,5)),(2,2))
+
+def test_no_label_cost_keeps_observed_constraints():
+    from tools.mire_m22_development import no_label_cost
+    from mire_engine.solver import Problem, solve
+    p=Problem(np.array([[0.,4.,4.,4.],[4.,0.,4.,4.]]),[1,0,0,0],.3)
+    alt=no_label_cost(p)
+    assert np.array_equal(alt.observed,p.observed)
+    assert np.allclose(alt.costs,0)
+    assert alt.missing_rate.tolist()==[.3,1.,1.,1.]
+    res=solve(alt)
+    assert res.optimal and res.labels.tolist()==[0,1]
