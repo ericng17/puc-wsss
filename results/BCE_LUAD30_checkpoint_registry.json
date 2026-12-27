@@ -1,0 +1,72 @@
+{
+  "archive_member": "checkpoints/bce/sshr_bce_luad30_seed11.pth",
+  "file_bytes": 451129549,
+  "sha256": "4f717427d7e493e634c2e31fb363945051566c3ad14a716cf25b6f633712cb7e",
+  "state_dict_entries": 260,
+  "tensor_elements": 112760569,
+  "dtypes": {
+    "torch.float32": 221,
+    "torch.int64": 39
+  },
+  "nonfinite_keys": [],
+  "archive": "checkpoints.zip",
+  "torch_version": "2.10.0+cpu",
+  "parameter_count": 112709714,
+  "strict_load": "passed",
+  "smoke_test": "passed synthetic 224x224 CPU FP32 forward_cam and existing MIRE exporter",
+  "smoke_shapes": {
+    "cam": [
+      4,
+      224,
+      224
+    ],
+    "raw_28_1": [
+      4,
+      28,
+      28
+    ],
+    "raw_28_2": [
+      4,
+      28,
+      28
+    ],
+    "raw_deep": [
+      4,
+      28,
+      28
+    ],
+    "prob": [
+      4
+    ],
+    "features": [
+      16,
+      16,
+      256
+    ]
+  },
+  "run_identity_status": "filename/user attribution and compatible architecture; epoch and metric identity not encoded in extracted state_dict, validation replay pending",
+  "source_tested": "puc-wsss-local(2).zip/notebooks/bce_loss.ipynb embedded SOURCE_ARCHIVE",
+  "tested_source_archive_sha256": "a5264da756a862133d5742509ef285cd3eb932d48bd714416aade366576134b6",
+  "reported_run_source_sha256": "4426dff892ebf38998f9a729b9652ac32776e6ff0cf7ae9c96cbfe2ceac7236b",
+  "exact_training_source_verified": false,
+  "reported_run": {
+    "dataset": "LUAD",
+    "seed": 11,
+    "missing_rate": 0.3,
+    "epochs": 25,
+    "batch_size": 20,
+    "lr": 0.01,
+    "amp": "bf16",
+    "dataset_revision": "db41ca8ad5fed44d81ce8e6acb3276647a6d9b47",
+    "manifest_sha256": "c92ca2a20c1695371a8c4fdf894011875d92c4d69bf47cdaf39b552d378012cb",
+    "class_names": [
+      "TE",
+      "NEC",
+      "LYM",
+      "TAS"
+    ],
+    "val_miou": 0.7139900830712497,
+    "test_miou": 0.7363132705257804
+  },
+  "remote_backup_verified": false
+}

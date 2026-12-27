@@ -1,0 +1,1046 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-10",
+  "metric_units": "fractions 0..1; missing_rate fraction",
+  "class_order": [
+    "TE",
+    "NEC",
+    "LYM",
+    "TAS"
+  ],
+  "runs": [
+    {
+      "run_id": "PUC_LUAD30_ablation1_S11",
+      "family": "PUC",
+      "method": "ablation1",
+      "dataset": "LUAD-HistoSeg",
+      "missing_rate": 0.3,
+      "training_seed": 11,
+      "corruption_seed": 11,
+      "dataset_revision": "db41ca8ad5fed44d81ce8e6acb3276647a6d9b47",
+      "status": "completed",
+      "epochs_completed": 25,
+      "epochs_planned": 25,
+      "selected_epoch": 22,
+      "selection": "maximum validation mIoU",
+      "batch_size": 4,
+      "lr": 0.001,
+      "amp": "bf16",
+      "init_sha256": "c062815991546213d30850ba2f135f19a77cc7ac91694642a88b4562b51ef3a6",
+      "manifest_sha256": "c92ca2a20c1695371a8c4fdf894011875d92c4d69bf47cdaf39b552d378012cb",
+      "source_archive_sha256": "24763ca3e8a7d8e6385532d0a7b86b1fae04fa52244d563e803a6242aeb5a86d",
+      "source": "audit/puc/luad30/ablation1/final_test_summary.json",
+      "config_path": "audit/puc/luad30/ablation1/run_config.json",
+      "original_archive": "results (5).zip",
+      "best_checkpoint_sha256": "067fe7a158a9154c180814890980f6c96074e505953d21d9ad640759e0d32b2a",
+      "hf_snapshot_prefix": null,
+      "source_resume": "/kaggle/input/notebooks/phamphuc0903/puc-wsss-b10-ablation1-luad30-epoch16-20/b10_runs/luad_m30_c11_s11_ablation1_gmm_stability_v2/checkpoints/training_resume.pth",
+      "evaluation_recipe": {
+        "amp": "bf16",
+        "cam_weights": [
+          0.6,
+          0.2,
+          0.2
+        ],
+        "infer_thr": null,
+        "image_size": 224,
+        "background_excluded_by_gt": true
+      }
+    },
+    {
+      "run_id": "PUC_LUAD40_ablation1_S11",
+      "family": "PUC",
+      "method": "ablation1",
+      "dataset": "LUAD-HistoSeg",
+      "missing_rate": 0.4,
+      "training_seed": 11,
+      "corruption_seed": 11,
+      "dataset_revision": "db41ca8ad5fed44d81ce8e6acb3276647a6d9b47",
+      "status": "completed",
+      "epochs_completed": 25,
+      "epochs_planned": 25,
+      "selected_epoch": 22,
+      "selection": "maximum validation mIoU",
+      "batch_size": 4,
+      "lr": 0.001,
+      "amp": "bf16",
+      "init_sha256": "c062815991546213d30850ba2f135f19a77cc7ac91694642a88b4562b51ef3a6",
+      "manifest_sha256": "0fef26676cf763f8b17888ea4e76341230e25cd95a264c571207f163aa42eddb",
+      "source_archive_sha256": "24763ca3e8a7d8e6385532d0a7b86b1fae04fa52244d563e803a6242aeb5a86d",
+      "source": "audit/puc/luad40/ablation1/final_test_summary.json",
+      "config_path": "audit/puc/luad40/ablation1/run_config.json",
+      "original_archive": "results (3)(4).zip",
+      "best_checkpoint_sha256": "046a64d8c3fdfbc6be5774e5bb5adaf7e533f31604cfd2ec781640fe42f00be1",
+      "hf_snapshot_prefix": null,
+      "source_resume": "/kaggle/input/notebooks/phamphuc0903/puc-wsss-b10-ablation1-luad40-epoch16-20/b10_runs/luad_m40_c11_s11_ablation1_gmm_stability_v2/checkpoints/training_resume.pth",
+      "evaluation_recipe": {
+        "amp": "bf16",
+        "cam_weights": [
+          0.6,
+          0.2,
+          0.2
+        ],
+        "infer_thr": null,
+        "image_size": 224,
+        "background_excluded_by_gt": true
+      }
+    },
+    {
+      "run_id": "PUC_LUAD30_ablation2_S11",
+      "family": "PUC",
+      "method": "ablation2",
+      "dataset": "LUAD-HistoSeg",
+      "missing_rate": 0.3,
+      "training_seed": 11,
+      "corruption_seed": 11,
+      "dataset_revision": "db41ca8ad5fed44d81ce8e6acb3276647a6d9b47",
+      "status": "completed",
+      "epochs_completed": 25,
+      "epochs_planned": 25,
+      "selected_epoch": 16,
+      "selection": "maximum validation mIoU",
+      "batch_size": 4,
+      "lr": 0.001,
+      "amp": "bf16",
+      "init_sha256": "c062815991546213d30850ba2f135f19a77cc7ac91694642a88b4562b51ef3a6",
+      "manifest_sha256": "c92ca2a20c1695371a8c4fdf894011875d92c4d69bf47cdaf39b552d378012cb",
+      "source_archive_sha256": "24763ca3e8a7d8e6385532d0a7b86b1fae04fa52244d563e803a6242aeb5a86d",
+      "source": "audit/puc/luad30/ablation2/final_test_summary.json",
+      "config_path": "audit/puc/luad30/ablation2/run_config.json",
+      "original_archive": "B13_Ablation2_LUAD30_Final_Test(1).zip",
+      "best_checkpoint_sha256": "d566bcae9aeff3cd9c43f0d31924f8886a862631edb20d1b0996d699251a74e5",
+      "hf_snapshot_prefix": "LUAD30/ablation2/epoch_0025_20261205T171424440667Z",
+      "source_resume": "/content/puc_b12_colab/20261205T171424440667Z/source_run/checkpoints/training_resume.pth",
+      "evaluation_recipe": {
+        "amp": "bf16",
+        "cam_weights": [
+          0.6,
+          0.2,
+          0.2
+        ],
+        "infer_thr": null,
+        "image_size": 224,
+        "background_excluded_by_gt": true
+      }
+    },
+    {
+      "run_id": "PUC_LUAD30_fixedcorr_S11",
+      "family": "PUC",
+      "method": "fixedcorr",
+      "dataset": "LUAD-HistoSeg",
+      "missing_rate": 0.3,
+      "training_seed": 11,
+      "corruption_seed": 11,
+      "dataset_revision": "db41ca8ad5fed44d81ce8e6acb3276647a6d9b47",
+      "status": "early_stop_evaluated",
+      "epochs_completed": 22,
+      "epochs_planned": 25,
+      "selected_epoch": 18,
+      "selection": "maximum validation mIoU",
+      "batch_size": 4,
+      "lr": 0.001,
+      "amp": "bf16",
+      "init_sha256": "c062815991546213d30850ba2f135f19a77cc7ac91694642a88b4562b51ef3a6",
+      "manifest_sha256": "c92ca2a20c1695371a8c4fdf894011875d92c4d69bf47cdaf39b552d378012cb",
+      "source_archive_sha256": "24763ca3e8a7d8e6385532d0a7b86b1fae04fa52244d563e803a6242aeb5a86d",
+      "source": "audit/puc/luad30/fixedcorr/final_test_summary.json",
+      "config_path": "audit/puc/luad30/fixedcorr/run_config.json",
+      "original_archive": "B16_FixedCorr_LUAD30_Final_Test (1).zip",
+      "best_checkpoint_sha256": "2fb8656630509aceafe36013f9fd9696123b7255e32077b56a4b9d281931d1ec",
+      "hf_snapshot_prefix": "LUAD30/fixedcorr/epoch_0022_20261206T235306881177Z",
+      "source_resume": "/content/puc_b16_colab/20261206T235306881177Z/source_run/checkpoints/training_resume.pth",
+      "evaluation_recipe": {
+        "amp": "bf16",
+        "cam_weights": [
+          0.6,
+          0.2,
+          0.2
+        ],
+        "infer_thr": null,
+        "image_size": 224,
+        "background_excluded_by_gt": true
+      }
+    },
+    {
+      "run_id": "SSHR_LUAD30_BCE_S11",
+      "family": "SSHR",
+      "method": "corrupted_BCE",
+      "dataset": "LUAD-HistoSeg",
+      "missing_rate": 0.3,
+      "training_seed": 11,
+      "corruption_seed": 11,
+      "dataset_revision": "db41ca8ad5fed44d81ce8e6acb3276647a6d9b47",
+      "status": "completed",
+      "epochs_completed": 25,
+      "epochs_planned": 25,
+      "selected_epoch": null,
+      "selection": "reported final metrics; selected checkpoint epoch not explicitly recorded",
+      "batch_size": 20,
+      "lr": 0.01,
+      "amp": "bf16",
+      "init_sha256": "ba78aaa679439089303e4d755b0f7a5b842eee514a2dd226c2bd2023ae088151",
+      "source_archive_sha256": "4426dff892ebf38998f9a729b9652ac32776e6ff0cf7ae9c96cbfe2ceac7236b",
+      "manifest_sha256": "c92ca2a20c1695371a8c4fdf894011875d92c4d69bf47cdaf39b552d378012cb",
+      "source": "audit/sshr/luad30/metrics.json",
+      "config_path": "audit/sshr/luad30/config.json",
+      "original_archive": "teammate_luad.zip",
+      "evaluation_recipe": {
+        "tta": true,
+        "ignore_ids": [
+          4,
+          255
+        ],
+        "class_thresholds": {
+          "luad": [
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "bcss": [
+            0.8,
+            0.9,
+            0.8,
+            0.6
+          ]
+        },
+        "cam_weights": [
+          0.6,
+          0.2,
+          0.2
+        ],
+        "img_size": 224
+      }
+    },
+    {
+      "run_id": "SSHR_LUAD40_BCE_S11",
+      "family": "SSHR",
+      "method": "corrupted_BCE",
+      "dataset": "LUAD-HistoSeg",
+      "missing_rate": 0.4,
+      "training_seed": 11,
+      "corruption_seed": 11,
+      "dataset_revision": "db41ca8ad5fed44d81ce8e6acb3276647a6d9b47",
+      "status": "completed",
+      "epochs_completed": 25,
+      "epochs_planned": 25,
+      "selected_epoch": null,
+      "selection": "reported final metrics; selected checkpoint epoch not explicitly recorded",
+      "batch_size": 20,
+      "lr": 0.01,
+      "amp": "bf16",
+      "init_sha256": "ba78aaa679439089303e4d755b0f7a5b842eee514a2dd226c2bd2023ae088151",
+      "source_archive_sha256": "4426dff892ebf38998f9a729b9652ac32776e6ff0cf7ae9c96cbfe2ceac7236b",
+      "manifest_sha256": "0fef26676cf763f8b17888ea4e76341230e25cd95a264c571207f163aa42eddb",
+      "source": "audit/sshr/luad40/metrics.json",
+      "config_path": "audit/sshr/luad40/config.json",
+      "original_archive": "teammate_luad.zip",
+      "evaluation_recipe": {
+        "tta": true,
+        "ignore_ids": [
+          4,
+          255
+        ],
+        "class_thresholds": {
+          "luad": [
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "bcss": [
+            0.8,
+            0.9,
+            0.8,
+            0.6
+          ]
+        },
+        "cam_weights": [
+          0.6,
+          0.2,
+          0.2
+        ],
+        "img_size": 224
+      }
+    },
+    {
+      "run_id": "SSHR_LUAD50_BCE_S11",
+      "family": "SSHR",
+      "method": "corrupted_BCE",
+      "dataset": "LUAD-HistoSeg",
+      "missing_rate": 0.5,
+      "training_seed": 11,
+      "corruption_seed": 11,
+      "dataset_revision": "db41ca8ad5fed44d81ce8e6acb3276647a6d9b47",
+      "status": "config_only",
+      "epochs_completed": null,
+      "epochs_planned": 25,
+      "selected_epoch": null,
+      "selection": "reported final metrics; selected checkpoint epoch not explicitly recorded",
+      "batch_size": 20,
+      "lr": 0.01,
+      "amp": "bf16",
+      "init_sha256": "ba78aaa679439089303e4d755b0f7a5b842eee514a2dd226c2bd2023ae088151",
+      "source_archive_sha256": "4426dff892ebf38998f9a729b9652ac32776e6ff0cf7ae9c96cbfe2ceac7236b",
+      "manifest_sha256": "8138c51b67bc05be1a7d553f28323783f820f3d0345ef039e50b960daa04e625",
+      "source": "audit/sshr/luad50/config.json",
+      "config_path": "audit/sshr/luad50/config.json",
+      "original_archive": "teammate_luad.zip",
+      "evaluation_recipe": {
+        "tta": true,
+        "ignore_ids": [
+          4,
+          255
+        ],
+        "class_thresholds": {
+          "luad": [
+            0.2,
+            0.2,
+            0.2,
+            0.2
+          ],
+          "bcss": [
+            0.8,
+            0.9,
+            0.8,
+            0.6
+          ]
+        },
+        "cam_weights": [
+          0.6,
+          0.2,
+          0.2
+        ],
+        "img_size": 224
+      }
+    },
+    {
+      "run_id": "PUC_LUAD30_full_S11",
+      "family": "PUC",
+      "method": "full",
+      "dataset": "LUAD-HistoSeg",
+      "missing_rate": 0.3,
+      "training_seed": 11,
+      "corruption_seed": 11,
+      "status": "discontinued",
+      "epochs_completed": 17,
+      "epochs_planned": 25,
+      "selected_epoch": 16,
+      "selection": "best observed validation only; no final test",
+      "source": "audit/validation_history.csv",
+      "original_archive": "audit.zip",
+      "notes": "15 warm-up + 2 full epochs; stopped per user, then B16 FixedCorr. No final test."
+    }
+  ],
+  "checkpoints": [
+    {
+      "run_id": "PUC_LUAD30_ablation1_S11",
+      "kind": "stage1_best_val.pth",
+      "expected_sha256": "067fe7a158a9154c180814890980f6c96074e505953d21d9ad640759e0d32b2a",
+      "location": "Kaggle B10 final epoch 25 output; exact final notebook locator not in upload",
+      "availability": "hash_only_recover_from_original_run",
+      "local_weights_in_upload": false,
+      "source": "audit/puc/luad30/ablation1/final_test_summary.json"
+    },
+    {
+      "run_id": "PUC_LUAD40_ablation1_S11",
+      "kind": "stage1_best_val.pth",
+      "expected_sha256": "046a64d8c3fdfbc6be5774e5bb5adaf7e533f31604cfd2ec781640fe42f00be1",
+      "location": "Kaggle B10 final epoch 25 output; exact final notebook locator not in upload",
+      "availability": "hash_only_recover_from_original_run",
+      "local_weights_in_upload": false,
+      "source": "audit/puc/luad40/ablation1/final_test_summary.json"
+    },
+    {
+      "run_id": "PUC_LUAD30_ablation2_S11",
+      "kind": "stage1_best_val.pth",
+      "expected_sha256": "d566bcae9aeff3cd9c43f0d31924f8886a862631edb20d1b0996d699251a74e5",
+      "location": "hf://buckets/PhamPhuc0903/puc-wsss-checkpoints/LUAD30/ablation2/epoch_0025_20261205T171424440667Z/checkpoints/stage1_best_val.pth",
+      "availability": "recorded_verified_backup_not_rechecked",
+      "local_weights_in_upload": false,
+      "source": "audit/puc/luad30/ablation2/hf_backup_verified.json"
+    },
+    {
+      "run_id": "PUC_LUAD30_ablation2_S11",
+      "kind": "stage1_last.pth",
+      "expected_sha256": "a4e7055a0874c122bcea9d41f4895cd6e8829e31881fef4f7f4886333a4da896",
+      "location": "hf://buckets/PhamPhuc0903/puc-wsss-checkpoints/LUAD30/ablation2/epoch_0025_20261205T171424440667Z/checkpoints/stage1_last.pth",
+      "availability": "recorded_verified_backup_not_rechecked",
+      "local_weights_in_upload": false,
+      "source": "audit/puc/luad30/ablation2/hf_backup_verified.json"
+    },
+    {
+      "run_id": "PUC_LUAD30_ablation2_S11",
+      "kind": "training_resume.pth",
+      "expected_sha256": "814e87cb0d14c0bb9350b4cb09d918464fc33027957a0cab8ba4e0b7fa87437f",
+      "location": "hf://buckets/PhamPhuc0903/puc-wsss-checkpoints/LUAD30/ablation2/epoch_0025_20261205T171424440667Z/checkpoints/training_resume.pth",
+      "availability": "recorded_verified_backup_not_rechecked",
+      "local_weights_in_upload": false,
+      "source": "audit/puc/luad30/ablation2/hf_backup_verified.json"
+    },
+    {
+      "run_id": "PUC_LUAD30_fixedcorr_S11",
+      "kind": "stage1_best_val.pth",
+      "expected_sha256": "2fb8656630509aceafe36013f9fd9696123b7255e32077b56a4b9d281931d1ec",
+      "location": "hf://buckets/PhamPhuc0903/puc-wsss-checkpoints/LUAD30/fixedcorr/epoch_0022_20261206T235306881177Z/checkpoints/stage1_best_val.pth",
+      "availability": "recorded_verified_backup_not_rechecked",
+      "local_weights_in_upload": false,
+      "source": "audit/puc/luad30/fixedcorr/hf_backup_verified.json"
+    },
+    {
+      "run_id": "PUC_LUAD30_fixedcorr_S11",
+      "kind": "stage1_last.pth",
+      "expected_sha256": "4cfd96f452734fcc81e1fbaa47514246179b6bc087b09f2ac8132e5c536ba87b",
+      "location": "hf://buckets/PhamPhuc0903/puc-wsss-checkpoints/LUAD30/fixedcorr/epoch_0022_20261206T235306881177Z/checkpoints/stage1_last.pth",
+      "availability": "recorded_verified_backup_not_rechecked",
+      "local_weights_in_upload": false,
+      "source": "audit/puc/luad30/fixedcorr/hf_backup_verified.json"
+    },
+    {
+      "run_id": "PUC_LUAD30_fixedcorr_S11",
+      "kind": "training_resume.pth",
+      "expected_sha256": "32b6e3c5433fc38698664d7663daa5e358596d6e164c3767430dd792fc3cdc87",
+      "location": "hf://buckets/PhamPhuc0903/puc-wsss-checkpoints/LUAD30/fixedcorr/epoch_0022_20261206T235306881177Z/checkpoints/training_resume.pth",
+      "availability": "recorded_verified_backup_not_rechecked",
+      "local_weights_in_upload": false,
+      "source": "audit/puc/luad30/fixedcorr/hf_backup_verified.json"
+    },
+    {
+      "run_id": "SSHR_LUAD30_BCE_S11",
+      "kind": "evaluated_model_weights",
+      "expected_sha256": "",
+      "location": "Kaggle teammate original run; request exact checkpoint and hash",
+      "availability": "missing_from_upload",
+      "local_weights_in_upload": false,
+      "source": "audit/sshr/luad30/metrics.json"
+    },
+    {
+      "run_id": "SSHR_LUAD40_BCE_S11",
+      "kind": "evaluated_model_weights",
+      "expected_sha256": "",
+      "location": "Kaggle teammate original run; request exact checkpoint and hash",
+      "availability": "missing_from_upload",
+      "local_weights_in_upload": false,
+      "source": "audit/sshr/luad40/metrics.json"
+    },
+    {
+      "run_id": "PUC_LUAD30_full_S11",
+      "kind": "best observed checkpoint",
+      "location": "not supplied",
+      "availability": "unknown; optional for discontinued run",
+      "local_weights_in_upload": false,
+      "source": "audit/validation_history.csv"
+    }
+  ],
+  "mire": {
+    "dataset": "LUAD-HistoSeg",
+    "missing_rate": 0.3,
+    "seed": 11,
+    "evidence_checkpoint_sha256": "067fe7a158a9154c180814890980f6c96074e505953d21d9ad640759e0d32b2a",
+    "locked_protocol": {
+      "partition": "diagnostic",
+      "n": 200,
+      "config": "clean4_nec1",
+      "weights": [
+        2,
+        1,
+        2,
+        2
+      ],
+      "anchor_fraction": 0.75,
+      "anchor_neighbors": 15,
+      "grid": "grid8",
+      "beta": 32,
+      "spatial": 0.5,
+      "probability": 0.15,
+      "region_bias": 0,
+      "missing_rate": 0.3,
+      "margin_delta": 0.002,
+      "class_tau": 0.05,
+      "coverage_targets": [
+        0.5,
+        0.7,
+        0.9
+      ],
+      "comparators": [
+        "A1",
+        "A1_observed_union",
+        "M2",
+        "M22",
+        "M23",
+        "M23_no_label_cost",
+        "M23_MAP"
+      ],
+      "notes": "Locked from M23 development; no tuning on diagnostic. Region certificates not for dense refinement."
+    },
+    "current_stage": "M3.3 complete, negative result; M3.4 next",
+    "local_uni_cache": "audit/mire_m33/local/ not supplied; preserve original Kaggle output",
+    "test_student": "not trained"
+  },
+  "archives": [
+    {
+      "name": "B13_Ablation2_LUAD30_Final_Test(1).zip",
+      "bytes": 12179,
+      "sha256": "0c88363fd70ee6a6665aeee41ccc35610eeb8905a9718c5762d69f3a9b27c4d0"
+    },
+    {
+      "name": "B16_FixedCorr_LUAD30_Final_Test (1).zip",
+      "bytes": 11871,
+      "sha256": "e07400613e88cba304f2a997f79b51bf7da53b6739f109170ef21444885f7e04"
+    },
+    {
+      "name": "MIRE-Seg_Research_Proposal(1).docx",
+      "bytes": 37601,
+      "sha256": "1e2178a5bb21c188177b63074f4a6d1dbcb48df8b61a763a9c9e2fdbe54e9bfb"
+    },
+    {
+      "name": "MIRE_M33_baseline_reproduction.json",
+      "bytes": 6248,
+      "sha256": "615d6ec3257e1769d1379138e32c64ac65ea875449a72fec9917ab079292df54"
+    },
+    {
+      "name": "PUC_WSSS_MIRE_M33_LocalUNI_Kaggle_fixed.ipynb",
+      "bytes": 21893,
+      "sha256": "63924662209c970da0b1ee13e82c86cba156d4c8062a1e50f7af1d6a4af29fec"
+    },
+    {
+      "name": "audit.zip",
+      "bytes": 345057075,
+      "sha256": "007e4df0658bbecc4f7ad0087eb77bfa4bcab538f3643ce9871b7ba1907b5654"
+    },
+    {
+      "name": "development.json",
+      "bytes": 23636,
+      "sha256": "cd04a09636a910175a3c143fb5ca9b389941acbd7828dc3a6f608b38a088a6e6"
+    },
+    {
+      "name": "embeddings.zip",
+      "bytes": 63525040,
+      "sha256": "c1e3443ca7c6595b9d0aa20df10114f825dd65839eb74e1c8f10358eca819a0f"
+    },
+    {
+      "name": "proposal (2)(1).docx",
+      "bytes": 2279582,
+      "sha256": "d1da192f33d3dddf1e883fbf07c445f0ac4893cfa232ffd698cd47649a27eeab"
+    },
+    {
+      "name": "puc-wsss-local(2).zip",
+      "bytes": 2056471,
+      "sha256": "9fade51608492c93132f53aad7ce673663fdf3c6098390acb938f094e4830efa"
+    },
+    {
+      "name": "puc-wsss-mire-m33.zip",
+      "bytes": 25268,
+      "sha256": "89c30b58c90fd416e9ba7c7ddda404563e3b9facd9af65e5bf105d03d195e00b"
+    },
+    {
+      "name": "results (3)(4).zip",
+      "bytes": 353091,
+      "sha256": "a12f5d18bbe64940946571753d67e8885f18d16558dfdab40945d56f048dc8d0"
+    },
+    {
+      "name": "results (5).zip",
+      "bytes": 359667,
+      "sha256": "b968d8b7d4b2b7450361792dc76dbbe9d5b57f8aab99cfae13028b9064c41551"
+    },
+    {
+      "name": "teammate_luad.zip",
+      "bytes": 319560,
+      "sha256": "b42c248c036f4097a989ddb9995bb9b621d3d77e017bb3580cd39541f832be94"
+    }
+  ],
+  "missing": [
+    "SSHR clean metrics",
+    "LUAD50 metrics",
+    "BCSS results",
+    "B14 final test (discontinued)",
+    "model weights all runs",
+    "M33 local UNI tokens",
+    "MIRE student training/test"
+  ],
+  "notes": [
+    "BCE and PUC evaluation/training settings differ; do not attribute differences to loss alone.",
+    "MIRE pseudo-mask validation partitions are not final test segmentation results.",
+    "No live HF verification; backup record only."
+  ],
+  "mire_source_catalog": [
+    {
+      "path": "audit/mire_m1/MIRE_M1_summary.json",
+      "partition": null,
+      "n": null,
+      "methods": [],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m1/dev_pilot.json",
+      "partition": null,
+      "n": 100,
+      "methods": [
+        "B11",
+        "pixel_argmax",
+        "B2",
+        "B3",
+        "B4",
+        "M1_beta4",
+        "M1_beta16"
+      ],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m1/evidence/evidence_index.json",
+      "partition": "val",
+      "n": null,
+      "methods": [],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m1/evidence/observed_val.json",
+      "partition": "hash-based patch split; not patient independent",
+      "n": null,
+      "methods": [],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m1/evidence/replay.json",
+      "partition": null,
+      "n": null,
+      "methods": [],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m1/reference/reference.json",
+      "partition": "val",
+      "n": null,
+      "methods": [],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m2/m2_controls.json",
+      "partition": "development",
+      "n": 100,
+      "methods": [
+        "B11_gate",
+        "B11_gate_union_y",
+        "observed_gate_fallback",
+        "pixel_soft_prob_y",
+        "B4_matched_map",
+        "B4_matched_dense",
+        "MIRE_map",
+        "MIRE_dense"
+      ],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m2/m2_dense.json",
+      "partition": "development",
+      "n": 100,
+      "methods": [
+        "grid8_map",
+        "grid8_dense_0.0",
+        "grid8_dense_0.05",
+        "grid8_dense_0.15",
+        "grid16_map",
+        "grid16_dense_0.0",
+        "grid16_dense_0.05",
+        "grid16_dense_0.15"
+      ],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m2/m2_margins.json",
+      "partition": "development_sorted_id_subset",
+      "n": 20,
+      "methods": [],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m2/m2_margins_all100.json",
+      "partition": "development_sorted_id_subset",
+      "n": 100,
+      "methods": [],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m2/m2_sweep.json",
+      "partition": "development",
+      "n": 100,
+      "methods": [
+        "B11",
+        "B2_grid8",
+        "B3_grid8",
+        "B4_grid8",
+        "grid8_b16",
+        "grid8_b32",
+        "grid8_b64",
+        "grid16_b32",
+        "grid16_b64",
+        "slic64_b32",
+        "slic128_b32",
+        "grid8_b32_nospatial",
+        "grid8_b32_color",
+        "grid8_b32_prob005",
+        "grid8_b32_prob015",
+        "grid8_b32_proto",
+        "grid16_b32_prob005",
+        "slic128_b32_color_prob",
+        "grid8_logcam_b8"
+      ],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m21/MIRE_M21_oracle_results.json",
+      "partition": "development",
+      "n": 100,
+      "methods": [
+        "A1_original",
+        "A1_union_observed",
+        "unmasked_CAM",
+        "MIRE_M2_MAP",
+        "MIRE_M2_dense",
+        "oracle_presence_CAM",
+        "oracle_majority_grid8",
+        "oracle_majority_grid16",
+        "oracle_majority_slic64",
+        "oracle_majority_slic128"
+      ],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m21/oracle.json",
+      "partition": "development",
+      "n": 100,
+      "methods": [
+        "A1_original",
+        "A1_union_observed",
+        "unmasked_CAM",
+        "MIRE_M2_MAP",
+        "MIRE_M2_dense",
+        "oracle_presence_CAM",
+        "oracle_majority_grid8",
+        "oracle_majority_grid16",
+        "oracle_majority_slic64",
+        "oracle_majority_slic128"
+      ],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m22/MIRE_M22_development.json",
+      "partition": "development",
+      "n": 100,
+      "methods": [
+        "B11",
+        "B11_observed_union",
+        "M2_control",
+        "M2_control_no_label_cost",
+        "UNI_edges_only",
+        "UNI_proto_05",
+        "UNI_proto_1",
+        "UNI_proto_2",
+        "UNI_proto_2_no_label_cost",
+        "UNI_proto_05_edges",
+        "UNI_proto_1_edges",
+        "UNI_proto_1_edges_no_label_cost",
+        "UNI_proto_2_edges",
+        "M2_grid16",
+        "UNI_proto_1_edges_grid16"
+      ],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m22/MIRE_M22_summary.json",
+      "partition": null,
+      "n": null,
+      "methods": [],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m22/uni/train_anchor_index.json",
+      "partition": "training",
+      "n": null,
+      "methods": [],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m22/uni/uni_index.json",
+      "partition": null,
+      "n": null,
+      "methods": [],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m23/controls.json",
+      "partition": "development",
+      "n": 100,
+      "methods": [
+        "map",
+        "dense",
+        "no_label_cost",
+        "unmasked_fused",
+        "oracle_presence_fused",
+        "oracle_presence_cam"
+      ],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m23/margins.json",
+      "partition": "development_sorted_id_subset",
+      "n": 100,
+      "methods": [],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m23/sweep.json",
+      "partition": "development",
+      "n": 100,
+      "methods": [
+        "baseline",
+        "nec0",
+        "nec05",
+        "nec1",
+        "nec15",
+        "all3",
+        "all4",
+        "other3_nec1",
+        "other4_nec1",
+        "k8",
+        "clean4",
+        "clean8",
+        "clean4_nec1",
+        "clean8_nec1",
+        "grid16",
+        "grid16_nec1",
+        "grid16_other3_nec1",
+        "grid16_clean8"
+      ],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m24/diagnostic.json",
+      "partition": "diagnostic",
+      "n": 200,
+      "methods": [
+        "A1",
+        "A1_observed_union",
+        "M2",
+        "M22",
+        "M23",
+        "M23_no_label_cost",
+        "M23_MAP"
+      ],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m24/locked_protocol.json",
+      "partition": "diagnostic",
+      "n": 200,
+      "methods": [],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m24/margins_10_30.json",
+      "partition": "diagnostic",
+      "n": 20,
+      "methods": [],
+      "note": "raw file; shard/runtime pilot is not an independent benchmark"
+    },
+    {
+      "path": "audit/mire_m24/margins_110_130.json",
+      "partition": "diagnostic",
+      "n": 20,
+      "methods": [],
+      "note": "raw file; shard/runtime pilot is not an independent benchmark"
+    },
+    {
+      "path": "audit/mire_m24/margins_130_150.json",
+      "partition": "diagnostic",
+      "n": 20,
+      "methods": [],
+      "note": "raw file; shard/runtime pilot is not an independent benchmark"
+    },
+    {
+      "path": "audit/mire_m24/margins_150_170.json",
+      "partition": "diagnostic",
+      "n": 20,
+      "methods": [],
+      "note": "raw file; shard/runtime pilot is not an independent benchmark"
+    },
+    {
+      "path": "audit/mire_m24/margins_170_190.json",
+      "partition": "diagnostic",
+      "n": 20,
+      "methods": [],
+      "note": "raw file; shard/runtime pilot is not an independent benchmark"
+    },
+    {
+      "path": "audit/mire_m24/margins_190_200.json",
+      "partition": "diagnostic",
+      "n": 10,
+      "methods": [],
+      "note": "raw file; shard/runtime pilot is not an independent benchmark"
+    },
+    {
+      "path": "audit/mire_m24/margins_30_50.json",
+      "partition": "diagnostic",
+      "n": 20,
+      "methods": [],
+      "note": "raw file; shard/runtime pilot is not an independent benchmark"
+    },
+    {
+      "path": "audit/mire_m24/margins_50_70.json",
+      "partition": "diagnostic",
+      "n": 20,
+      "methods": [],
+      "note": "raw file; shard/runtime pilot is not an independent benchmark"
+    },
+    {
+      "path": "audit/mire_m24/margins_70_90.json",
+      "partition": "diagnostic",
+      "n": 20,
+      "methods": [],
+      "note": "raw file; shard/runtime pilot is not an independent benchmark"
+    },
+    {
+      "path": "audit/mire_m24/margins_90_110.json",
+      "partition": "diagnostic",
+      "n": 20,
+      "methods": [],
+      "note": "raw file; shard/runtime pilot is not an independent benchmark"
+    },
+    {
+      "path": "audit/mire_m24/margins_full.json",
+      "partition": "diagnostic",
+      "n": 200,
+      "methods": [],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m24/margins_runtime_pilot.json",
+      "partition": "diagnostic",
+      "n": 10,
+      "methods": [],
+      "note": "raw file; shard/runtime pilot is not an independent benchmark"
+    },
+    {
+      "path": "audit/mire_m3/cert_0.json",
+      "partition": "development",
+      "n": 20,
+      "methods": [
+        "M23",
+        "none",
+        "lp",
+        "milp",
+        "lp_milp",
+        "exact"
+      ],
+      "note": "raw file; shard/runtime pilot is not an independent benchmark"
+    },
+    {
+      "path": "audit/mire_m3/cert_20.json",
+      "partition": "development",
+      "n": 20,
+      "methods": [
+        "M23",
+        "none",
+        "lp",
+        "milp",
+        "lp_milp",
+        "exact"
+      ],
+      "note": "raw file; shard/runtime pilot is not an independent benchmark"
+    },
+    {
+      "path": "audit/mire_m3/cert_40.json",
+      "partition": "development",
+      "n": 20,
+      "methods": [
+        "M23",
+        "none",
+        "lp",
+        "milp",
+        "lp_milp",
+        "exact"
+      ],
+      "note": "raw file; shard/runtime pilot is not an independent benchmark"
+    },
+    {
+      "path": "audit/mire_m3/cert_60.json",
+      "partition": "development",
+      "n": 20,
+      "methods": [
+        "M23",
+        "none",
+        "lp",
+        "milp",
+        "lp_milp",
+        "exact"
+      ],
+      "note": "raw file; shard/runtime pilot is not an independent benchmark"
+    },
+    {
+      "path": "audit/mire_m3/cert_80.json",
+      "partition": "development",
+      "n": 20,
+      "methods": [
+        "M23",
+        "none",
+        "lp",
+        "milp",
+        "lp_milp",
+        "exact"
+      ],
+      "note": "raw file; shard/runtime pilot is not an independent benchmark"
+    },
+    {
+      "path": "audit/mire_m3/certificates.json",
+      "partition": "development",
+      "n": 100,
+      "methods": [
+        "M23",
+        "none",
+        "lp",
+        "milp",
+        "lp_milp",
+        "exact"
+      ],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m3/sweep.json",
+      "partition": "development",
+      "n": 100,
+      "methods": [
+        "M23",
+        "local_context_graph",
+        "two_hop_graph",
+        "context_unary_025",
+        "context_unary_050",
+        "context_combined"
+      ],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m33/baseline_reproduction.json",
+      "partition": "development",
+      "n": 100,
+      "methods": [
+        "S0_M23"
+      ],
+      "note": ""
+    },
+    {
+      "path": "audit/mire_m33/development.json",
+      "partition": "development",
+      "n": 100,
+      "methods": [
+        "S0_M23",
+        "S1_local",
+        "S2_mix25",
+        "S2_mix50",
+        "S2_mix75",
+        "S3_nec_local",
+        "S4_mix50_graph"
+      ],
+      "note": ""
+    }
+  ]
+}
