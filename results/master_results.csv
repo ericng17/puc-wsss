@@ -1,0 +1,14 @@
+run_id,family,method,missing_rate,seed,split,n_images,miou,mean_dice,pixel_accuracy,epoch,status,source,source_key
+PUC_LUAD30_ablation1_S11,PUC,ablation1,0.3,11,val,300,0.6524424625822715,0.7880230360268489,0.8107109770102188,22,completed,audit/puc/luad30/ablation1/final_test_summary.json,validation_replay
+PUC_LUAD30_ablation1_S11,PUC,ablation1,0.3,11,test,307,0.6630619284992081,0.7972840214426711,0.7957290408793044,22,completed,audit/puc/luad30/ablation1/final_test_summary.json,score
+PUC_LUAD40_ablation1_S11,PUC,ablation1,0.4,11,val,300,0.6359112866022867,0.7759036735133287,0.8006784262481828,22,completed,audit/puc/luad40/ablation1/final_test_summary.json,validation_replay
+PUC_LUAD40_ablation1_S11,PUC,ablation1,0.4,11,test,307,0.6434175276490341,0.7829051744358664,0.7832224991377215,22,completed,audit/puc/luad40/ablation1/final_test_summary.json,score
+PUC_LUAD30_ablation2_S11,PUC,ablation2,0.3,11,val,300,0.6419305827563019,0.7765891149306233,0.8173269905146779,16,completed,audit/puc/luad30/ablation2/final_test_summary.json,validation_replay
+PUC_LUAD30_ablation2_S11,PUC,ablation2,0.3,11,test,307,0.6660611406896373,0.7991368083463919,0.7888190890120713,16,completed,audit/puc/luad30/ablation2/final_test_summary.json,score
+PUC_LUAD30_fixedcorr_S11,PUC,fixedcorr,0.3,11,val,300,0.6367349431510019,0.7736461186556105,0.8082934085221691,18,early_stop_evaluated,audit/puc/luad30/fixedcorr/final_test_summary.json,validation_replay
+PUC_LUAD30_fixedcorr_S11,PUC,fixedcorr,0.3,11,test,307,0.6611693671715483,0.7957694659769721,0.7856303171695851,18,early_stop_evaluated,audit/puc/luad30/fixedcorr/final_test_summary.json,score
+SSHR_LUAD30_BCE_S11,SSHR,corrupted_BCE,0.3,11,val,300,0.7139900830712497,0.8326408845923748,0.8357497959237529,,completed,audit/sshr/luad30/metrics.json,val; pixel accuracy derived from confusion matrix
+SSHR_LUAD30_BCE_S11,SSHR,corrupted_BCE,0.3,11,test,307,0.7363132705257804,0.8475435570508963,0.8354289517095973,,completed,audit/sshr/luad30/metrics.json,test; pixel accuracy derived from confusion matrix
+SSHR_LUAD40_BCE_S11,SSHR,corrupted_BCE,0.4,11,val,300,0.6974178560416336,0.820885606566341,0.8271362262242496,,completed,audit/sshr/luad40/metrics.json,val; pixel accuracy derived from confusion matrix
+SSHR_LUAD40_BCE_S11,SSHR,corrupted_BCE,0.4,11,test,307,0.7146358294306441,0.8324263453354397,0.8179745750577568,,completed,audit/sshr/luad40/metrics.json,test; pixel accuracy derived from confusion matrix
+PUC_LUAD30_full_S11,PUC,full,0.3,11,val,300,0.6410899421230265,0.775922582176351,,16,discontinued,audit/validation_history.csv,B14 epoch 16
